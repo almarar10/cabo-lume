@@ -1,0 +1,34 @@
+# Reference material, never versioned
+/*.mp4
+/*.mov
+/*.mkv
+/*.webm
+/*.avi
+/reference/
+/_ref/
+
+# Gradle, Kotlin and Android
+.gradle/
+.kotlin/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+hs_err_pid*.log
+replay_pid*.log
+*.jks
+*.keystore
+/keystore.properties
+
+# IDE and system
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

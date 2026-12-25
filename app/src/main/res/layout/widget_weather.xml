@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Turns the pages of the landscape. It stops by itself when it is not on screen. -->
+    <ViewFlipper
+        android:id="@+id/widget_scene"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:autoStart="true"
+        android:importantForAccessibility="noHideDescendants" />
+
+    <LinearLayout
+        android:id="@+id/widget_hours"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_gravity="bottom"
+        android:baselineAligned="false"
+        android:layoutDirection="ltr"
+        android:orientation="horizontal" />
+</FrameLayout>

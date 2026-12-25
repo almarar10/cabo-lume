@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="language">es</string>
+
+    <string name="sky_sunny">Soleado</string>
+    <string name="sky_clear_night">Noche despejada</string>
+    <string name="sky_partly_cloudy">Nubes y claros</string>
+    <string name="sky_cloudy">Nublado</string>
+    <string name="sky_fog">Niebla</string>
+    <string name="sky_rain">Lluvia</string>
+    <string name="sky_thunderstorm">Tormenta</string>
+    <string name="sky_snow">Nieve</string>
+    <string name="sunrise_at">Amanecer %1$s</string>
+    <string name="sunset_at">Ocaso %1$s</string>
+
+    <!-- Over the cursor, with the time in the city. -->
+    <string name="now_label">Ahora · %1$s</string>
+    <string name="hour_selector">Hora del día</string>
+    <!-- Hour, temperature and sky, read by TalkBack. -->
+    <string name="selection">%1$s, %2$s, %3$s</string>
+    <plurals name="degrees">
+        <item quantity="one">%1$d\u00A0grado</item>
+        <item quantity="many">%1$d\u00A0grados</item>
+        <item quantity="other">%1$d\u00A0grados</item>
+    </plurals>
+
+    <string name="loading">Cargando…</string>
+    <string name="loading_forecast">Consultando el tiempo…</string>
+    <string name="no_data">Sin datos</string>
+    <string name="error_offline">Sin conexión ni datos guardados.</string>
+    <string name="error_server">Open-Meteo no ha respondido bien. Prueba dentro de un rato.</string>
+    <string name="retry">Reintentar</string>
+
+    <!-- Saved forecast: %1$s is one of the texts below. -->
+    <string name="not_updated">Sin actualizar · %1$s</string>
+    <string name="data_minutes_old">datos de hace %1$d\u00A0min</string>
+    <string name="data_hours_old">datos de hace %1$d\u00A0h</string>
+    <plurals name="data_days_old">
+        <item quantity="one">datos de hace %1$d\u00A0día</item>
+        <item quantity="many">datos de hace %1$d\u00A0días</item>
+        <item quantity="other">datos de hace %1$d\u00A0días</item>
+    </plurals>
+    <string name="data_of_day">datos del %1$s</string>
+
+    <!-- Action of the heading, read by TalkBack. -->
+    <string name="change_city">cambiar de ciudad</string>
+    <string name="search_title">Buscador de ciudades</string>
+    <string name="search_label">Buscar ciudad</string>
+    <string name="search_close">Cerrar</string>
+    <string name="search_running">Buscando…</string>
+    <string name="search_no_matches">Sin resultados. Revisa el nombre.</string>
+    <string name="search_offline">Sin conexión. No se puede buscar ahora.</string>
+    <string name="search_failed">Open-Meteo no ha respondido bien. Prueba dentro de un rato.</string>
+
+    <string name="data_source">Datos de Open-Meteo</string>
+    <string name="open_source_site">abrir la web de Open-Meteo</string>
+    <string name="places_source">Lugares de GeoNames</string>
+    <string name="open_places_site">abrir la web de GeoNames</string>
+    <string name="open_license">abrir la licencia</string>
+
+    <string name="favourites">Favoritos</string>
+    <string name="favourites_empty">Aún no tienes favoritos. Busca una ciudad y toca su estrella.</string>
+    <string name="favourite_save">Guardar</string>
+    <string name="favourite_saved">Guardada</string>
+    <!-- Star of a city, read by TalkBack. -->
+    <string name="favourite_toggle">%1$s en favoritos</string>
+
+    <string name="settings">Ajustes</string>
+    <string name="settings_units">Unidades</string>
+    <string name="settings_behaviour">Comportamiento</string>
+    <string name="setting_temperature">Temperatura</string>
+    <string name="setting_wind">Viento</string>
+    <string name="setting_clock">Reloj</string>
+    <string name="setting_animations">Paisaje animado</string>
+    <string name="setting_animations_note">Sin animación gasta menos batería. También en el widget.</string>
+    <string name="setting_haptics">Vibración</string>
+    <string name="setting_haptics_note">Un toque corto al cambiar de hora.</string>
+    <string name="knots">nudos</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+
+    <string name="open_details">ver todos los datos</string>
+    <string name="stat_feels_like">Sensación</string>
+    <string name="stat_rain">Lluvia</string>
+    <!-- Day and hour. -->
+    <string name="details_at">%1$s a las %2$s</string>
+    <string name="details_day">Todo el día</string>
+    <string name="today">Hoy</string>
+    <string name="tomorrow">Mañana</string>
+    <!-- For the narrow strip of days. -->
+    <string name="tomorrow_short">Mañana</string>
+    <string name="days">Días</string>
+    <string name="next_days">Próximos días</string>
+    <string name="uncertain_days">Orientativo</string>
+    <string name="uncertain_note">A más de una semana, la previsión puede cambiar mucho.</string>
+    <string name="uncertain_day">Previsión orientativa</string>
+    <string name="rain_chance">Lluvia %1$d\u00A0%%</string>
+    <string name="my_location">Mi ubicación</string>
+    <string name="use_location">Usar mi ubicación</string>
+    <string name="locating">Buscando dónde estás…</string>
+    <string name="location_denied">Sin permiso de ubicación. Puedes darlo en los ajustes del móvil o buscar tu ciudad.</string>
+    <string name="location_disabled">La ubicación del móvil está apagada. Enciéndela y vuelve a probar.</string>
+    <string name="location_failed">No se ha podido saber dónde estás. Prueba otra vez o busca tu ciudad.</string>
+    <string name="details_place">El lugar</string>
+    <string name="temperature">Temperatura</string>
+    <string name="feels_like">Sensación térmica</string>
+    <string name="humidity">Humedad</string>
+    <string name="dew_point">Punto de rocío</string>
+    <string name="rain_probability">Probabilidad de lluvia</string>
+    <string name="precipitation">Precipitación</string>
+    <string name="precipitation_note">en la hora anterior</string>
+    <string name="wind">Viento</string>
+    <string name="wind_from">del %1$s</string>
+    <string-array name="wind_directions">
+        <item>norte</item>
+        <item>noreste</item>
+        <item>este</item>
+        <item>sureste</item>
+        <item>sur</item>
+        <item>suroeste</item>
+        <item>oeste</item>
+        <item>noroeste</item>
+    </string-array>
+    <string name="gusts">Rachas</string>
+    <string name="uv_index">Índice UV</string>
+    <string name="uv_low">bajo</string>
+    <string name="uv_moderate">moderado</string>
+    <string name="uv_high">alto</string>
+    <string name="uv_very_high">muy alto</string>
+    <string name="uv_extreme">extremo</string>
+    <string name="pressure">Presión</string>
+    <string name="pressure_note">a nivel del mar</string>
+    <string name="visibility">Visibilidad</string>
+    <string name="cloud_cover">Nubosidad</string>
+    <string name="maximum">Máxima</string>
+    <string name="minimum">Mínima</string>
+    <string name="sunrise">Amanecer</string>
+    <string name="sunset">Ocaso</string>
+    <string name="daylight">Horas de luz</string>
+    <string name="polar_night">El sol no sale</string>
+    <string name="polar_day">El sol no se pone</string>
+    <string name="moon">Luna</string>
+    <string-array name="moon_phases">
+        <item>Nueva</item>
+        <item>Creciente</item>
+        <item>Cuarto creciente</item>
+        <item>Gibosa creciente</item>
+        <item>Llena</item>
+        <item>Gibosa menguante</item>
+        <item>Cuarto menguante</item>
+        <item>Menguante</item>
+    </string-array>
+    <string name="moon_lit">%1$d\u00A0%% iluminada</string>
+    <string name="local_time">Hora local</string>
+    <string name="elevation">Altitud</string>
+    <string name="elevation_note">sobre el nivel del mar</string>
+    <string name="coordinates">Coordenadas</string>
+    <!-- Initials of east and west. -->
+    <string name="east_initial">E</string>
+    <string name="west_initial">O</string>
+    <string name="place">Lugar</string>
+
+    <!-- What the puffin says, in a small bubble. %1$s is an hour. -->
+    <string name="advice_storm">Tormenta. Mejor a cubierto</string>
+    <string name="advice_storm_at">Tormenta: %1$s. A cubierto</string>
+    <string name="advice_snow">Nieva. Abrigo y botas</string>
+    <string name="advice_snow_at">Nieve: %1$s. Abrigo y botas</string>
+    <string name="advice_umbrella">Llueve. Lleva paraguas</string>
+    <string name="advice_umbrella_at">Lluvia: %1$s. Lleva paraguas</string>
+    <string name="advice_heat">Mucho calor. Agua y sombra</string>
+    <string name="advice_coat">Hace frío. Ponte el abrigo</string>
+    <string name="advice_go_now">Buen momento para salir</string>
+    <string name="advice_best_hour">Mejor hora para salir: %1$s</string>
+    <string name="advice_jacket">Refresca. Lleva chaqueta</string>
+    <string name="advice_light_clothes">Buen tiempo. Ropa ligera</string>
+
+    <!-- Button that goes through the 24 hours. -->
+    <string name="play_day">Reproducir el día</string>
+    <string name="play_stop">Parar</string>
+
+    <!-- In the list of widgets of the phone. -->
+    <string name="widget_description">La costa con el tiempo de tu ciudad, hora a hora</string>
+    <string name="widget_now">Ahora</string>
+</resources>

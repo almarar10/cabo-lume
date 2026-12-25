@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Cabo Lume</string>
+    <!-- Language of this file, for the dates, the numbers and the names of the cities. -->
+    <string name="language">en</string>
+
+    <string name="sky_sunny">Sunny</string>
+    <string name="sky_clear_night">Clear night</string>
+    <string name="sky_partly_cloudy">Partly cloudy</string>
+    <string name="sky_cloudy">Cloudy</string>
+    <string name="sky_fog">Fog</string>
+    <string name="sky_rain">Rain</string>
+    <string name="sky_thunderstorm">Thunderstorm</string>
+    <string name="sky_snow">Snow</string>
+    <string name="sunrise_at">Sunrise %1$s</string>
+    <string name="sunset_at">Sunset %1$s</string>
+
+    <!-- Over the cursor, with the time in the city. -->
+    <string name="now_label">Now · %1$s</string>
+    <string name="hour_selector">Hour of the day</string>
+    <!-- Hour, temperature and sky, read by TalkBack. -->
+    <string name="selection">%1$s, %2$s, %3$s</string>
+    <plurals name="degrees">
+        <item quantity="one">%1$d\u00A0degree</item>
+        <item quantity="other">%1$d\u00A0degrees</item>
+    </plurals>
+
+    <string name="loading">Loading…</string>
+    <string name="loading_forecast">Checking the weather…</string>
+    <string name="no_data">No data</string>
+    <string name="error_offline">No connection and no saved data.</string>
+    <string name="error_server">Open-Meteo did not answer properly. Try again in a while.</string>
+    <string name="retry">Try again</string>
+
+    <!-- Saved forecast: %1$s is one of the texts below. -->
+    <string name="not_updated">Not updated · %1$s</string>
+    <string name="data_minutes_old">data from %1$d\u00A0min ago</string>
+    <string name="data_hours_old">data from %1$d\u00A0h ago</string>
+    <plurals name="data_days_old">
+        <item quantity="one">data from %1$d\u00A0day ago</item>
+        <item quantity="other">data from %1$d\u00A0days ago</item>
+    </plurals>
+    <string name="data_of_day">data from %1$s</string>
+
+    <!-- Action of the heading, read by TalkBack. -->
+    <string name="change_city">change city</string>
+    <string name="search_title">City search</string>
+    <string name="search_label">Search for a city</string>
+    <string name="search_close">Close</string>
+    <string name="search_running">Searching…</string>
+    <string name="search_no_matches">No results. Check the name.</string>
+    <string name="search_offline">No connection. Search is not available now.</string>
+    <string name="search_failed">Open-Meteo did not answer properly. Try again in a while.</string>
+
+    <string name="data_source">Data from Open-Meteo</string>
+    <string name="open_source_site">open the Open-Meteo site</string>
+    <string name="places_source">Places from GeoNames</string>
+    <string name="open_places_site">open the GeoNames site</string>
+    <string name="data_license" translatable="false">CC BY 4.0</string>
+    <string name="open_license">open the licence</string>
+
+    <string name="favourites">Favourites</string>
+    <string name="favourites_empty">No favourites yet. Search for a city and tap its star.</string>
+    <string name="favourite_save">Save</string>
+    <string name="favourite_saved">Saved</string>
+    <!-- Star of a city, read by TalkBack. -->
+    <string name="favourite_toggle">%1$s in favourites</string>
+
+    <string name="settings">Settings</string>
+    <string name="settings_units">Units</string>
+    <string name="settings_behaviour">Behaviour</string>
+    <string name="setting_temperature">Temperature</string>
+    <string name="setting_wind">Wind</string>
+    <string name="setting_clock">Clock</string>
+    <string name="setting_animations">Moving landscape</string>
+    <string name="setting_animations_note">Uses less battery when off. Also for the widget.</string>
+    <string name="setting_haptics">Vibration</string>
+    <string name="setting_haptics_note">A short tick when the hour changes.</string>
+    <string name="knots">knots</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="version" translatable="false">Cabo Lume %1$s</string>
+
+    <string name="open_details">see all the data</string>
+    <string name="no_value" translatable="false">–</string>
+    <string name="stat_feels_like">Feels like</string>
+    <string name="stat_rain">Rain</string>
+    <!-- Day and hour. -->
+    <string name="details_at">%1$s at %2$s</string>
+    <string name="details_day">The whole day</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <!-- For the narrow strip of days. -->
+    <string name="tomorrow_short">Tmrw</string>
+    <string name="days">Days</string>
+    <string name="next_days">Next days</string>
+    <string name="uncertain_days">Rough guide</string>
+    <string name="uncertain_note">More than a week ahead, the forecast can change a lot.</string>
+    <string name="uncertain_day">Only a rough guide</string>
+    <string name="day_hour_label" translatable="false">%1$s · %2$s</string>
+    <string name="rain_chance">Rain %1$d%%</string>
+    <string name="my_location">My location</string>
+    <string name="use_location">Use my location</string>
+    <string name="locating">Finding where you are…</string>
+    <string name="location_denied">No location permission. You can grant it in the phone settings, or search for your city.</string>
+    <string name="location_disabled">Location is off on this phone. Turn it on and try again.</string>
+    <string name="location_failed">Could not find where you are. Try again or search for your city.</string>
+    <string name="details_place">The place</string>
+    <string name="temperature">Temperature</string>
+    <string name="feels_like">Feels like</string>
+    <string name="humidity">Humidity</string>
+    <string name="dew_point">Dew point</string>
+    <string name="rain_probability">Chance of rain</string>
+    <string name="precipitation">Precipitation</string>
+    <string name="precipitation_note">in the hour before</string>
+    <string name="wind">Wind</string>
+    <string name="wind_from">from the %1$s</string>
+    <string-array name="wind_directions">
+        <item>north</item>
+        <item>northeast</item>
+        <item>east</item>
+        <item>southeast</item>
+        <item>south</item>
+        <item>southwest</item>
+        <item>west</item>
+        <item>northwest</item>
+    </string-array>
+    <string name="gusts">Gusts</string>
+    <string name="uv_index">UV index</string>
+    <string name="uv_low">low</string>
+    <string name="uv_moderate">moderate</string>
+    <string name="uv_high">high</string>
+    <string name="uv_very_high">very high</string>
+    <string name="uv_extreme">extreme</string>
+    <string name="pressure">Pressure</string>
+    <string name="pressure_note">at sea level</string>
+    <string name="visibility">Visibility</string>
+    <string name="cloud_cover">Cloud cover</string>
+    <string name="maximum">High</string>
+    <string name="minimum">Low</string>
+    <string name="sunrise">Sunrise</string>
+    <string name="sunset">Sunset</string>
+    <string name="daylight">Daylight</string>
+    <string name="hours_minutes" translatable="false">%1$d\u00A0h %2$d\u00A0min</string>
+    <string name="polar_night">The sun does not rise</string>
+    <string name="polar_day">The sun does not set</string>
+    <string name="moon">Moon</string>
+    <string-array name="moon_phases">
+        <item>New</item>
+        <item>Waxing crescent</item>
+        <item>First quarter</item>
+        <item>Waxing gibbous</item>
+        <item>Full</item>
+        <item>Waning gibbous</item>
+        <item>Last quarter</item>
+        <item>Waning crescent</item>
+    </string-array>
+    <string name="moon_lit">%1$d%% lit</string>
+    <string name="local_time">Local time</string>
+    <string name="elevation">Elevation</string>
+    <string name="elevation_note">above sea level</string>
+    <string name="coordinates">Coordinates</string>
+    <!-- Initials of east and west. -->
+    <string name="east_initial">E</string>
+    <string name="west_initial">W</string>
+    <string name="place">Place</string>
+
+    <!-- What the puffin says, in a small bubble. %1$s is an hour. -->
+    <string name="advice_storm">Storm. Stay indoors</string>
+    <string name="advice_storm_at">Storm: %1$s. Stay indoors</string>
+    <string name="advice_snow">Snowing. Coat and boots</string>
+    <string name="advice_snow_at">Snow: %1$s. Coat and boots</string>
+    <string name="advice_umbrella">Raining. Take an umbrella</string>
+    <string name="advice_umbrella_at">Rain: %1$s. Take an umbrella</string>
+    <string name="advice_heat">Very hot. Water and shade</string>
+    <string name="advice_coat">Cold. Wear a coat</string>
+    <string name="advice_go_now">Good time to go out</string>
+    <string name="advice_best_hour">Best time to go out: %1$s</string>
+    <string name="advice_jacket">Cool. Take a jacket</string>
+    <string name="advice_light_clothes">Warm. Light clothes</string>
+
+    <!-- Button that goes through the 24 hours. -->
+    <string name="play_day">Play the day</string>
+    <string name="play_stop">Stop</string>
+
+    <!-- In the list of widgets of the phone. -->
+    <string name="widget_description">The coast with the weather of your city, hour by hour</string>
+    <string name="widget_now">Now</string>
+    <!-- Hour and sky, under the city. -->
+    <string name="widget_line" translatable="false">%1$s · %2$s</string>
+</resources>
